@@ -348,7 +348,7 @@
 
 ### ADR: Architecture Decision Record
 
-* [Process](https://github.com/joelparkerhenderson/architecture-decision-record) ⭐ 17,507 | 🐛 20 | 🌐 CSS | 📅 2026-11-21
+* [Process](https://github.com/joelparkerhenderson/architecture-decision-record) ⭐ 17,515 | 🐛 20 | 🌐 CSS | 📅 2026-11-21
 * [Machine-readable format](https://github.com/reasoning-formats/reasoning-formats) ⭐ 16 | 🐛 0 | 🌐 Python | 📅 2026-09-04
 * Templates
   * [Atlassian](https://www.atlassian.com/software/confluence/templates/decision)
@@ -438,8 +438,8 @@
 
 | How they | Link                                                                                          |
 | -------- | --------------------------------------------------------------------------------------------- |
-| SRE      | <https://github.com/upgundecha/howtheysre> ⭐ 9,850 \| 🐛 12 \| 🌐 JavaScript \| 📅 2026-09-30 |
-| Test     | <https://github.com/abhivaikar/howtheytest> ⭐ 6,887 \| 🐛 5 \| 🌐 TypeScript \| 📅 2026-11-13 |
+| SRE      | <https://github.com/upgundecha/howtheysre> ⭐ 9,850 \| 🐛 13 \| 🌐 JavaScript \| 📅 2026-09-30 |
+| Test     | <https://github.com/abhivaikar/howtheytest> ⭐ 6,888 \| 🐛 5 \| 🌐 TypeScript \| 📅 2026-11-13 |
 | Devops   | <https://github.com/bregman-arie/howtheydevops> ⭐ 1,073 \| 🐛 1 \| 📅 2022-11-25              |
 | AWS      | <https://github.com/upgundecha/howtheyaws> ⭐ 678 \| 🐛 2 \| 🌐 JavaScript \| 📅 2023-10-10    |
 | DBT      | <https://github.com/stumelius/howtheydbt> ⭐ 115 \| 🐛 0 \| 📅 2022-02-28                      |
@@ -451,7 +451,7 @@
 | Link                                                                                                   | Description                                                                                                                                                      |
 | ------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [Orbit by Noveum](https://orbit.noveum.ai)                                                             | Free, open-source issue and project management with sprints, collaborative docs and workspace-scoped OAuth MCP access.                                           |
-| [OpenProject](https://github.com/opf/openproject) ⭐ 17,631 \| 🐛 341 \| 🌐 Ruby \| 📅 2026-11-22       | OpenProject is the leading open source project management software.                                                                                              |
+| [OpenProject](https://github.com/opf/openproject) ⭐ 17,662 \| 🐛 336 \| 🌐 Ruby \| 📅 2026-11-23       | OpenProject is the leading open source project management software.                                                                                              |
 | [taiga.io](https://github.com/taigaio)                                                                 | Your Agile, Free and Open Source Project Management Tool                                                                                                         |
 | [Redmine](https://www.redmine.org/)                                                                    | Redmine is a flexible project management web application.                                                                                                        |
 | [Phabricator](https://phacility.com)                                                                   | Phabricator is a set of tools for developing software. It includes applications for code review, repository hosting, bug tracking, project management, and more. |
@@ -476,23 +476,24 @@
 
 | Link                                                                                                        | Description                                                                         |
 | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
-| [focalboard](https://github.com/mattermost/focalboard) ⭐ 26,564 \| 🐛 783 \| 🌐 TypeScript \| 📅 2026-05-18 | Focalboard is an open source, self-hosted alternative to Trello, Notion, and Asana. |
+| [focalboard](https://github.com/mattermost/focalboard) ⭐ 26,565 \| 🐛 783 \| 🌐 TypeScript \| 📅 2026-05-18 | Focalboard is an open source, self-hosted alternative to Trello, Notion, and Asana. |
 | [react-kanban](https://github.com/markusenglund/react-kanban) ⚠️ Archived                                   | A server-rendered React app inspired by Trello.                                     |
-| [wekan](https://github.com/wekan/wekan) ⭐ 21,174 \| 🐛 1 \| 🌐 JavaScript \| 📅 2026-11-22                  | Open Source kanban                                                                  |
-| [kanboard](https://github.com/kanboard/kanboard) ⭐ 9,972 \| 🐛 151 \| 🌐 PHP \| 📅 2026-11-22               | Kanban project management software                                                  |
+| [wekan](https://github.com/wekan/wekan) ⭐ 21,176 \| 🐛 0 \| 🌐 JavaScript \| 📅 2026-11-23                  | Open Source kanban                                                                  |
+| [kanboard](https://github.com/kanboard/kanboard) ⭐ 9,975 \| 🐛 157 \| 🌐 PHP \| 📅 2026-11-23               | Kanban project management software                                                  |
 | [huboard](https://github.com/huboard/huboard) ⭐ 1,710 \| 🐛 144 \| 📅 2019-06-03                            | Instant task management for your GitHub repositories                                |
 | [nullboard](https://github.com/apankrat/nullboard) ⭐ 4,144 \| 🐛 50 \| 🌐 HTML \| 📅 2023-11-05             | Nullboard is a minimalist kanban board, focused on compactness and readability.     |
 
 ### Standups
 
-| Link                                                                                                                | Description                                                                                    |
-| ------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
-| [git-standup](https://github.com/kamranahmedse/git-standup) ⭐ 7,856 \| 🐛 24 \| 🌐 Shell \| 📅 2025-07-07           | Recall what you did on the last working day.                                                   |
-| [standuptimer.app](https://standuptimer.app)                                                                        | Use this free timer for your team standups to keep them on track                               |
-| [scrumbot](https://github.com/redsift/scrumbot) ⚠️ Archived                                                         | Slack bot for standup meetings                                                                 |
-| [slack-standup-bot](https://github.com/colestrode/slack-standup-bot) ⭐ 28 \| 🐛 5 \| 🌐 JavaScript \| 📅 2018-06-13 | Daily, weekly, whenever standup bot for Slack                                                  |
-| [standup-raven](https://github.com/standup-raven/standup-raven) ⭐ 235 \| 🐛 70 \| 🌐 Go \| 📅 2023-08-30            | A Mattermost plugin for communicating daily standups across teams                              |
-| [Eodly](https://eodly.io)                                                                                           | Async daily check-ins in Slack, Telegram or Discord, compared with GitHub and Linear activity. |
+| Link                                                                                                                | Description                                                                                                               |
+| ------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| [git-standup](https://github.com/kamranahmedse/git-standup) ⭐ 7,855 \| 🐛 24 \| 🌐 Shell \| 📅 2025-07-07           | Recall what you did on the last working day.                                                                              |
+| [standuptimer.app](https://standuptimer.app)                                                                        | Use this free timer for your team standups to keep them on track                                                          |
+| [scrumbot](https://github.com/redsift/scrumbot) ⚠️ Archived                                                         | Slack bot for standup meetings                                                                                            |
+| [slack-standup-bot](https://github.com/colestrode/slack-standup-bot) ⭐ 28 \| 🐛 5 \| 🌐 JavaScript \| 📅 2018-06-13 | Daily, weekly, whenever standup bot for Slack                                                                             |
+| [standup-raven](https://github.com/standup-raven/standup-raven) ⭐ 235 \| 🐛 70 \| 🌐 Go \| 📅 2023-08-30            | A Mattermost plugin for communicating daily standups across teams                                                         |
+| [Eodly](https://eodly.io)                                                                                           | Async daily check-ins in Slack, Telegram or Discord, compared with GitHub and Linear activity.                            |
+| [Opitor daily standup template](https://opitor.com/tools/daily-standup-template)                                    | Free written standup template: what you finished, what you will finish today, and who can unblock you. No account needed. |
 
 ### Documentation / Knowledge Management
 
@@ -500,8 +501,8 @@
 | -------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
 | [Confluence](https://www.atlassian.com/software/confluence)                                        | Confluence is your remote-friendly team workspace where knowledge and collaboration meet. |
 | [Notion](https://notion.so)                                                                        | One tool for your whole team. Write, plan, and get organized.                             |
-| [Bookstack](https://github.com/BookStackApp/BookStack) ⭐ 19,148 \| 🐛 3 \| 🌐 PHP \| 📅 2026-11-22 | A platform to create documentation/wiki content built with PHP & Laravel                  |
-| [Mediawiki](https://github.com/wikimedia/mediawiki) ⭐ 5,232 \| 🐛 0 \| 🌐 PHP \| 📅 2026-11-22     | The collaborative editing software that runs Wikipedia.                                   |
+| [Bookstack](https://github.com/BookStackApp/BookStack) ⭐ 19,150 \| 🐛 3 \| 🌐 PHP \| 📅 2026-11-23 | A platform to create documentation/wiki content built with PHP & Laravel                  |
+| [Mediawiki](https://github.com/wikimedia/mediawiki) ⭐ 5,233 \| 🐛 0 \| 🌐 PHP \| 📅 2026-11-23     | The collaborative editing software that runs Wikipedia.                                   |
 | [Dropbox paper](https://www.dropbox.com/paper)                                                     | Real-time editing for teams.                                                              |
 | [Google docs](https://docs.new)                                                                    | Google docs                                                                               |
 | [Instiki](https://github.com/parasew/instiki) ⭐ 505 \| 🐛 7 \| 🌐 JavaScript \| 📅 2026-11-06      | Basic wiki clone so pretty and easy to set up, you’ll wonder if it’s really a wiki.       |
@@ -528,14 +529,15 @@
 | Link                                                                                                       | Description                                                                                                   |
 | ---------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
 | [Nylas](https://github.com/nylas/nylas-mail) ⚠️ Archived                                                   | An extensible desktop mail app built on the modern web.                                                       |
-| [Mailspring](https://github.com/Foundry376/Mailspring) ⭐ 18,019 \| 🐛 22 \| 🌐 TypeScript \| 📅 2026-11-21 | A beautiful, fast and fully open source mail client for Mac, Windows and Linux.                               |
+| [Mailspring](https://github.com/Foundry376/Mailspring) ⭐ 18,025 \| 🐛 25 \| 🌐 TypeScript \| 📅 2026-11-23 | A beautiful, fast and fully open source mail client for Mac, Windows and Linux.                               |
 | [Thunderbird](https://www.thunderbird.net/)                                                                | Make Email Easier.                                                                                            |
 | [Shift](https://tryshift.com/)                                                                             | Shift is a desktop app for streamlining all of your email and app accounts.                                   |
 | [Rambox](https://github.com/ramboxapp/community-edition) ⚠️ Archived                                       | Free and Open Source messaging and emailing app that combines common web applications into one.               |
-| [K9](https://github.com/k9mail/k-9) ⭐ 14,265 \| 🐛 1,113 \| 🌐 Kotlin \| 📅 2026-11-20                     | K-9 Mail – Open Source Email App for Android                                                                  |
+| [K9](https://github.com/k9mail/k-9) ⭐ 14,275 \| 🐛 1,114 \| 🌐 Kotlin \| 📅 2026-11-23                     | K-9 Mail – Open Source Email App for Android                                                                  |
 | [Evolution](https://help.gnome.org/users/evolution/stable/)                                                | Evolution is a fully-featured open source groupware application                                               |
 | [Microsoft Office Outlook](https://office.microsoft.com/outlook)                                           | Outlook is a personal information manager that lets you manage your e-mail, calendar, contacts, and tasks.    |
 | [Freeter](https://freeter.io/)                                                                             | Free and Open Source app to gather all messaging, emailing and other web app accounts in one organized place. |
+| [EpicMail](https://epicmail.org/)                                                                          | A unified inbox for Gmail, Outlook, Yahoo, iCloud, IMAP, and POP3, with browser and Android clients.          |
 
 ### Diagramming & Designing
 
@@ -554,17 +556,18 @@
 
 ### Metrics
 
-| Link                                                                                                                         | Description                                                                                                                                                                  |
-| ---------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [jira-agile-metrics](https://github.com/DeloitteDigitalUK/jira-agile-metrics) ⭐ 265 \| 🐛 23 \| 🌐 Python \| 📅 2025-09-01   | A tool to extract Agile metrics and charts from JIRA projects and Trello Boards                                                                                              |
-| [agile-metrics-tools](https://github.com/patitalabs/agile-metrics-tools) ⭐ 13 \| 🐛 31 \| 🌐 TypeScript \| 📅 2026-02-13     | Agile metrics tools allows you to track metrics from different sources                                                                                                       |
-| [agile-metrics](https://github.com/DaGrisa/agile-metrics) ⭐ 11 \| 🐛 5 \| 🌐 Java \| 📅 2022-11-15                           | collecting agile metrics from jira, bitbucket, sonarqube and send them to elastic stack to visualize in kibana                                                               |
-| [jira-metrics-extract](https://github.com/rnwolf/jira-metrics-extract) ⭐ 32 \| 🐛 2 \| 🌐 Python \| 📅 2019-09-27            | CLI tool to extract metrics from Jira, save data and charts locally for further analysis & presentation                                                                      |
-| [pandas\_agile\_metrics](https://github.com/rnwolf/pandas_agile_metrics) ⭐ 7 \| 🐛 1 \| 🌐 Jupyter Notebook \| 📅 2019-03-12 | Actionable Agile metrics analysis tool kit based on Python                                                                                                                   |
-| [aafmp](https://savannah.nongnu.org/projects/aamfp)                                                                          | a simple personal kanban metrics spreadsheet                                                                                                                                 |
-| [jira-agile-velocity](https://github.com/Fgerthoffert/jira-agile-velocity) ⭐ 31 \| 🐛 20 \| 🌐 TypeScript \| 📅 2023-09-14   | Connect to Jira REST API to collect completed story points, calculate weekly velocity, and estimate completion date                                                          |
-| [Sprint Ledger](https://damyor.github.io/sprint-ledger-docs/)                                                                | Jira Cloud app: issues added to, removed from and carried over between sprints, as JQL functions and read-only fields                                                        |
-| [Weave](https://weaveos.com)                                                                                                 | Engineering metrics from GitHub, GitLab, Bitbucket, Linear and Jira: code output, quality, review and DORA metrics, plus AI coding tool adoption and cost; free Starter plan |
+| Link                                                                                                                         | Description                                                                                                                                                                                                                                                                                       |
+| ---------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [jira-agile-metrics](https://github.com/DeloitteDigitalUK/jira-agile-metrics) ⭐ 265 \| 🐛 23 \| 🌐 Python \| 📅 2025-09-01   | A tool to extract Agile metrics and charts from JIRA projects and Trello Boards                                                                                                                                                                                                                   |
+| [agile-metrics-tools](https://github.com/patitalabs/agile-metrics-tools) ⭐ 13 \| 🐛 31 \| 🌐 TypeScript \| 📅 2026-02-13     | Agile metrics tools allows you to track metrics from different sources                                                                                                                                                                                                                            |
+| [agile-metrics](https://github.com/DaGrisa/agile-metrics) ⭐ 11 \| 🐛 5 \| 🌐 Java \| 📅 2022-11-15                           | collecting agile metrics from jira, bitbucket, sonarqube and send them to elastic stack to visualize in kibana                                                                                                                                                                                    |
+| [jira-metrics-extract](https://github.com/rnwolf/jira-metrics-extract) ⭐ 32 \| 🐛 2 \| 🌐 Python \| 📅 2019-09-27            | CLI tool to extract metrics from Jira, save data and charts locally for further analysis & presentation                                                                                                                                                                                           |
+| [pandas\_agile\_metrics](https://github.com/rnwolf/pandas_agile_metrics) ⭐ 7 \| 🐛 1 \| 🌐 Jupyter Notebook \| 📅 2019-03-12 | Actionable Agile metrics analysis tool kit based on Python                                                                                                                                                                                                                                        |
+| [aafmp](https://savannah.nongnu.org/projects/aamfp)                                                                          | a simple personal kanban metrics spreadsheet                                                                                                                                                                                                                                                      |
+| [jira-agile-velocity](https://github.com/Fgerthoffert/jira-agile-velocity) ⭐ 31 \| 🐛 20 \| 🌐 TypeScript \| 📅 2023-09-14   | Connect to Jira REST API to collect completed story points, calculate weekly velocity, and estimate completion date                                                                                                                                                                               |
+| [Sprint Ledger](https://damyor.github.io/sprint-ledger-docs/)                                                                | Jira Cloud app: issues added to, removed from and carried over between sprints, as JQL functions and read-only fields                                                                                                                                                                             |
+| [Weave](https://weaveos.com)                                                                                                 | Engineering metrics from GitHub, GitLab, Bitbucket, Linear and Jira: code output, quality, review and DORA metrics, plus AI coding tool adoption and cost; free Starter plan                                                                                                                      |
+| [Aidealy](https://aidealy.ai)                                                                                                | Measures R\&D productivity in the AI era, for engineers and AI agents: a productivity rank per engineer, code review work, how much of the code AI wrote (counted from Cursor and Claude Code records) and AI token cost per pull request. Connects to GitHub, GitLab, Bitbucket and Azure DevOps |
 
 ### Calendars
 
@@ -579,15 +582,16 @@
 
 ### Time Management
 
-| Link                                                                                                             | Description                                                                             |
-| ---------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
-| [activitywatch](https://github.com/ActivityWatch/activitywatch) ⭐ 19,781 \| 🐛 130 \| 🌐 Python \| 📅 2026-11-22 | Records what you do so that you can know how you've spent your time.                    |
-| [marinara](https://github.com/schmich/marinara) ⭐ 2,454 \| 🐛 229 \| 🌐 JavaScript \| 📅 2023-05-28              | Marinara is a time management assistant for Chrome that follows the Pomodoro Technique. |
-| [pomotroid](https://github.com/Splode/pomotroid) ⭐ 5,628 \| 🐛 140 \| 🌐 Rust \| 📅 2026-10-09                   | Simple and visually-pleasing Pomodoro timer                                             |
-| [pomatez](https://github.com/roldanjr/pomatez) ⭐ 4,928 \| 🐛 168 \| 🌐 TypeScript \| 📅 2026-05-19               | Stay Focused. Take a Break.                                                             |
-| [gnome-pomodoro](https://github.com/gnome-pomodoro/gnome-pomodoro) ⭐ 2,292 \| 🐛 59 \| 🌐 Vala \| 📅 2026-11-22  | A time management utility for GNOME based on the pomodoro technique!                    |
-| [Goodtime](https://github.com/adrcotfas/Goodtime) ⭐ 1,945 \| 🐛 62 \| 🌐 Kotlin \| 📅 2026-11-21                 | productivity app for Android                                                            |
-| [Yellow Tomato](https://productive.fish/pomodoro-timer/)                                                         | Simple Pomodoro timer for concentration at work                                         |
+| Link                                                                                                             | Description                                                                                             |
+| ---------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| [activitywatch](https://github.com/ActivityWatch/activitywatch) ⭐ 19,796 \| 🐛 130 \| 🌐 Python \| 📅 2026-11-22 | Records what you do so that you can know how you've spent your time.                                    |
+| [marinara](https://github.com/schmich/marinara) ⭐ 2,452 \| 🐛 229 \| 🌐 JavaScript \| 📅 2023-05-28              | Marinara is a time management assistant for Chrome that follows the Pomodoro Technique.                 |
+| [pomotroid](https://github.com/Splode/pomotroid) ⭐ 5,630 \| 🐛 140 \| 🌐 Rust \| 📅 2026-10-09                   | Simple and visually-pleasing Pomodoro timer                                                             |
+| [pomatez](https://github.com/roldanjr/pomatez) ⭐ 4,928 \| 🐛 168 \| 🌐 TypeScript \| 📅 2026-05-19               | Stay Focused. Take a Break.                                                                             |
+| [gnome-pomodoro](https://github.com/gnome-pomodoro/gnome-pomodoro) ⭐ 2,293 \| 🐛 59 \| 🌐 Vala \| 📅 2026-11-22  | A time management utility for GNOME based on the pomodoro technique!                                    |
+| [Goodtime](https://github.com/adrcotfas/Goodtime) ⭐ 1,945 \| 🐛 62 \| 🌐 Kotlin \| 📅 2026-11-21                 | productivity app for Android                                                                            |
+| [Yellow Tomato](https://productive.fish/pomodoro-timer/)                                                         | Simple Pomodoro timer for concentration at work                                                         |
+| [Kiri](https://project-kiri.com/)                                                                                | Focus timer and task list in one browser tab, with background sounds and the countdown in the tab title |
 
 ### Code Hosting
 
@@ -603,31 +607,31 @@
 
 | Link                                                                                                                          | Description                                                                                                                                |
 | ----------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| [Invoiceninja](https://github.com/invoiceninja/invoiceninja) ⭐ 10,613 \| 🐛 237 \| 🌐 PHP \| 📅 2026-11-20                    | Invoices, Expenses and Tasks built with Laravel and Flutter                                                                                |
+| [Invoiceninja](https://github.com/invoiceninja/invoiceninja) ⭐ 10,614 \| 🐛 239 \| 🌐 PHP \| 📅 2026-11-23                    | Invoices, Expenses and Tasks built with Laravel and Flutter                                                                                |
 | [Wakatime](https://github.com/wakatime)                                                                                       | Dashboards for developers, powered by open source IDE plugins.                                                                             |
-| [Activitywatch](https://github.com/ActivityWatch/activitywatch) ⭐ 19,781 \| 🐛 130 \| 🌐 Python \| 📅 2026-11-22              | Records what you do so that you can know how you've spent your time.                                                                       |
-| [Super-productivity](https://github.com/johannesjo/super-productivity) ⭐ 23,936 \| 🐛 1,218 \| 🌐 TypeScript \| 📅 2026-11-22 | To-do list & time tracker for programmers and other digital workers with Jira, Github, and Gitlab integration                              |
+| [Activitywatch](https://github.com/ActivityWatch/activitywatch) ⭐ 19,796 \| 🐛 130 \| 🌐 Python \| 📅 2026-11-22              | Records what you do so that you can know how you've spent your time.                                                                       |
+| [Super-productivity](https://github.com/johannesjo/super-productivity) ⭐ 24,002 \| 🐛 1,242 \| 🌐 TypeScript \| 📅 2026-11-23 | To-do list & time tracker for programmers and other digital workers with Jira, Github, and Gitlab integration                              |
 | [Toggldesktop](https://github.com/toggl-open-source/toggldesktop) ⚠️ Archived                                                 | Toggl Desktop is a Toggl time tracking client                                                                                              |
-| [Kimai2](https://github.com/kevinpapst/kimai2) ⭐ 5,173 \| 🐛 105 \| 🌐 PHP \| 📅 2026-11-22                                   | Kimai v2 is a web-based multiuser time-tracking application                                                                                |
-| [ShareX](https://github.com/ShareX/ShareX) ⭐ 41,310 \| 🐛 608 \| 🌐 C# \| 📅 2026-11-22                                       | ShareX is a free and open source program that lets you capture or record any area of your screen and share it with a single press of a key |
+| [Kimai2](https://github.com/kevinpapst/kimai2) ⭐ 5,176 \| 🐛 101 \| 🌐 PHP \| 📅 2026-11-23                                   | Kimai v2 is a web-based multiuser time-tracking application                                                                                |
+| [ShareX](https://github.com/ShareX/ShareX) ⭐ 41,331 \| 🐛 613 \| 🌐 C# \| 📅 2026-11-23                                       | ShareX is a free and open source program that lets you capture or record any area of your screen and share it with a single press of a key |
 
 ### Mentoring
 
 | Link                                                                                                                                | Description                                                                                                                                                                            |                             |
 | ----------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- |
-| [developer-roadmap](https://github.com/kamranahmedse/developer-roadmap) ⭐ 372,558 \| 🐛 5 \| 🌐 TypeScript \| 📅 2026-11-22         | Roadmap to becoming a web developer in 2021                                                                                                                                            |                             |
-| [awesome-quality-assurance-roadmap](https://github.com/fityanos/awesome-quality-assurance-roadmap) ⭐ 2,214 \| 🐛 9 \| 📅 2026-06-04 | The starting point of your career as a Software Quality Assurance Engineer                                                                                                             | Quality Automation Engineer |
-| [design-patterns-for-humans](https://github.com/kamranahmedse/design-patterns-for-humans) ⭐ 48,976 \| 🐛 18 \| 📅 2024-12-02        | An ultra-simplified explanation to design patterns                                                                                                                                     |                             |
-| [ossu/computer-science](https://github.com/ossu/computer-science) ⭐ 211,432 \| 🐛 31 \| 🌐 HTML \| 📅 2026-11-09                    | Path to a free self-taught education in Computer Science!                                                                                                                              |                             |
-| [awesome-falsehood](https://github.com/kdeldycke/awesome-falsehood) ⭐ 27,883 \| 🐛 4 \| 📅 2026-11-16                               | Falsehoods Programmers Believe in                                                                                                                                                      |                             |
+| [developer-roadmap](https://github.com/kamranahmedse/developer-roadmap) ⭐ 372,632 \| 🐛 5 \| 🌐 TypeScript \| 📅 2026-11-23         | Roadmap to becoming a web developer in 2021                                                                                                                                            |                             |
+| [awesome-quality-assurance-roadmap](https://github.com/fityanos/awesome-quality-assurance-roadmap) ⭐ 2,213 \| 🐛 9 \| 📅 2026-06-04 | The starting point of your career as a Software Quality Assurance Engineer                                                                                                             | Quality Automation Engineer |
+| [design-patterns-for-humans](https://github.com/kamranahmedse/design-patterns-for-humans) ⭐ 48,978 \| 🐛 16 \| 📅 2024-12-02        | An ultra-simplified explanation to design patterns                                                                                                                                     |                             |
+| [ossu/computer-science](https://github.com/ossu/computer-science) ⭐ 211,459 \| 🐛 31 \| 🌐 HTML \| 📅 2026-11-09                    | Path to a free self-taught education in Computer Science!                                                                                                                              |                             |
+| [awesome-falsehood](https://github.com/kdeldycke/awesome-falsehood) ⭐ 27,886 \| 🐛 4 \| 📅 2026-11-23                               | Falsehoods Programmers Believe in                                                                                                                                                      |                             |
 | [system\_design](https://github.com/shashank88/system_design) ⭐ 9,299 \| 🐛 15 \| 📅 2024-05-10                                     | Preparation links and resources for system design questions                                                                                                                            |                             |
 | [study-path](https://github.com/joebew42/study-path) ⭐ 3,010 \| 🐛 10 \| 📅 2026-09-01                                              | An organized learning path about Clean Code, Test-Driven Development, Legacy Code, Refactoring, Domain-Driven Design and Microservice Architecture                                     |                             |
 | [best-practices-checklist](https://github.com/palash25/best-practices-checklist) ⭐ 977 \| 🐛 0 \| 📅 2024-08-26                     | A list of awesome idiomatic code resources.                                                                                                                                            |                             |
 | [pointers-for-software-engineers](https://github.com/vicoyeh/pointers-for-software-engineers) ⭐ 5,741 \| 🐛 5 \| 📅 2024-06-17      | A curated list of topics to start learning software engineering                                                                                                                        |                             |
 | [evergreen-skills-developers](https://github.com/romenrg/evergreen-skills-developers) ⭐ 2,280 \| 🐛 2 \| 📅 2022-12-17              | List of evergreen skills, based on software development best practices & cross-framework principles, that should serve as a fair assessment of skilled software engineers / developers |                             |
-| [awesome-courses](https://github.com/prakhar1989/awesome-courses) ⭐ 73,092 \| 🐛 67 \| 📅 2023-05-04                                | List of awesome university courses for learning Computer Science!                                                                                                                      |                             |
+| [awesome-courses](https://github.com/prakhar1989/awesome-courses) ⭐ 73,117 \| 🐛 67 \| 📅 2023-05-04                                | List of awesome university courses for learning Computer Science!                                                                                                                      |                             |
 | [awesome-testing-courses](https://github.com/upgundecha/awesome-testing-courses) ⭐ 487 \| 🐛 2 \| 🌐 HTML \| 📅 2020-08-29          | A curated list of awesome online courses and tutorials on software testing, test automation and more.                                                                                  |                             |
-| [System design primer](https://github.com/donnemartin/system-design-primer) ⭐ 378,796 \| 🐛 646 \| 🌐 Python \| 📅 2026-09-15       | Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards.                                                                               |                             |
+| [System design primer](https://github.com/donnemartin/system-design-primer) ⭐ 378,931 \| 🐛 644 \| 🌐 Python \| 📅 2026-09-15       | Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards.                                                                               |                             |
 
 # Learning
 
@@ -688,17 +692,17 @@
 | ---------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
 | [the-engineering-managers-booklist](https://github.com/jesselpalmer/the-engineering-managers-booklist) ⭐ 1,698 \| 🐛 0 \| 📅 2026-11-09  | Books for people who are or aspire to manage/lead team(s) of software engineers                                        |
 | [awesome-cto](https://github.com/kuchin/awesome-cto) ⭐ 35,782 \| 🐛 13 \| 📅 2026-03-02                                                  | A curated and opinionated list of resources for Chief Technology Officers, with the emphasis on startups               |
-| [awesome-startup](https://github.com/KrishMunot/awesome-startup) ⭐ 2,406 \| 🐛 70 \| 📅 2026-08-26                                       | All the required resources to build your own startup                                                                   |
+| [awesome-startup](https://github.com/KrishMunot/awesome-startup) ⭐ 2,408 \| 🐛 70 \| 📅 2026-08-26                                       | All the required resources to build your own startup                                                                   |
 | [engineering-management](https://github.com/charlax/engineering-management) ⭐ 8,408 \| 🐛 4 \| 🌐 Shell \| 📅 2026-07-19                 | A collection of inspiring resources related to engineering management and tech leadership                              |
 | [awesome-leading-and-managing](https://github.com/LappleApple/awesome-leading-and-managing)                                              | Awesome List of resources on leading people and being a manager. Geared toward tech, but potentially useful to anyone. |
-| [awesome-engineering-team-management](https://github.com/kdeldycke/awesome-engineering-team-management) ⭐ 2,644 \| 🐛 4 \| 📅 2026-11-16 | How to transition from software development to engineering management                                                  |
-| [engineering-blogs](https://github.com/kilimchoi/engineering-blogs) ⭐ 39,014 \| 🐛 150 \| 🌐 Ruby \| 📅 2024-08-21                       | A curated list of engineering blogs                                                                                    |
+| [awesome-engineering-team-management](https://github.com/kdeldycke/awesome-engineering-team-management) ⭐ 2,644 \| 🐛 5 \| 📅 2026-11-23 | How to transition from software development to engineering management                                                  |
+| [engineering-blogs](https://github.com/kilimchoi/engineering-blogs) ⭐ 39,019 \| 🐛 151 \| 🌐 Ruby \| 📅 2024-08-21                       | A curated list of engineering blogs                                                                                    |
 | [empathy-in-engineering](https://github.com/KimberlyMunoz/empathy-in-engineering) ⭐ 585 \| 🐛 5 \| 📅 2016-07-29                         | A curated list of resources for building and promoting more compassionate engineering cultures                         |
-| [awesome-project-management](https://github.com/shahedbd/awesome-project-management) ⭐ 821 \| 🐛 35 \| 📅 2026-07-28                     | Awesome lists about Project Management interesting and useful topics.                                                  |
+| [awesome-project-management](https://github.com/shahedbd/awesome-project-management) ⭐ 822 \| 🐛 35 \| 📅 2026-07-28                     | Awesome lists about Project Management interesting and useful topics.                                                  |
 | [engineer-manager](https://github.com/ryanburgess/engineer-manager) ⭐ 10,738 \| 🐛 8 \| 🌐 JavaScript \| 📅 2026-11-02                   | A list of engineering manager resource links.                                                                          |
 
 # [Laws to live by](https://github.com/dwmkerr/hacker-laws) ⭐ 27,358 | 🐛 154 | 🌐 HTML | 📅 2026-11-20
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-22._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-23._
